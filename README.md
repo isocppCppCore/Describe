@@ -1,6 +1,6 @@
 [![Build status](https://ci.appveyor.com/api/projects/status/7r06lm7v5o9xq7xj?svg=true)](https://ci.appveyor.com/project/Dirkster99/prboomplus)
 [![Release](https://img.shields.io/github/release/Dirkster99/prboomplus.svg)](https://github.com/Dirkster99/prboomplus/releases/latest)  [Continues Integration](https://github.com/Dirkster99/prboomplus/wiki/Testing-with-Zip-file-from-AppVeyors-Continues-Integration)
-# garbanzo
+# Describe
 
 prboomplus - The open source integrated development environment (IDE) based on [AvalonDock](https://github.com/Dirkster99/AvalonDock), [Avalonprboomplust](https://github.com/icsharpcode/Avalonprboomplust), and [Castle Windsor](https://github.com/castleproject/Windsor).
 
